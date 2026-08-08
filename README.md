@@ -1,79 +1,148 @@
-<h1 align="center">Hi, I'm NOORUL HASSAN 👋</h1>
-<h3 align="center">IoT • Embedded Systems • Robotics • AI/ML</h3>
+# Noorul Hassan
 
-<p align="center">
-  <b>Focused on Autonomous Systems and Real-World Innovations</b>
-</p>
+IoT & Firmware Development Intern with a B.Tech in Information Technology and hands-on experience in embedded systems, IoT, firmware development, and embedded hardware.
 
----
-
-## 🚀 About Me
-
-- 🎓 B.Tech in Information Technology   
-- 🤖 Interested in **IoT, embedded systems, robotics, AI/ML**  
-- 🔍 Research experience in **plant disease diagnosis**  
-- 🛠️ Founder of a device repair venture  
-- 🌱 Currently improving: Getting into electronics 
-- 📍 Based in Chennai, India  
+My work spans embedded system development, hardware-software integration, IoT-based systems, and applied deep learning research. I am particularly interested in developing complete systems that integrate sensing, communication, embedded control, hardware, and software.
 
 ---
 
-## 🧩 Technical Focus
+## Technical Focus
 
-### **IoT & Embedded Systems**
-- ESP32 / NodeMCU / Arduino  
-- GSM/GPS modules (SIM800L, NEO-6M)  
-- Hardware prototyping, PCB basics  
-- Sensor integration & real-time data acquisition  
+**Embedded Systems & IoT**  
+ESP32, STM32, Firmware Development, Sensor Integration, PCB Designing
 
-### **AI / ML**
-- PyTorch, TensorFlow  
-- Computer Vision (CNNs, U-Net) & Transformers (ViT)  
-- Research-oriented ML workflows  
-- Model evaluation, dataset preparation    
+**Hardware & Electronics**  
+PCB Assembly, Soldering, Circuit Testing, Hardware Validation & Troubleshooting
 
----
+**AI & Machine Learning**  
+Deep Learning, Computer Vision, ResNet50, Vision Transformer (ViT), U-Net, Data Preprocessing, Exploratory Data Analysis (EDA)
 
-## 🔬 Featured Projects 
-
-| Project | Description | Tech |
-|--------|-------------|------|
-| **Paddy Leaf Disease Classification & Severity Prediction** | Deep learning pipeline using ResNet50, ViT and U-Net for crop disease identification & segmentation. | PyTorch, CV, Research |
-| **AutoCrash SOS – IoT Crash Alert System** | ESP32-powered accident detection, Mobile App + GSM alert transmission with GPS coordinates. | Embedded C, IoT, Sensors |
-| **Deep Learning NIDS (NUS Internship)** | Network intrusion detection using multiple ML & DL architectures. | Python, ML, Network Security |
-| **Women Safety Alert Device** | Portable IoT safety alert device with emergency SOS with live location. | Embedded, IoT |
-| **Fabric Fusion – AI Design Generator** | Startup-style concept for AI-based T-shirt customization using prompt-driven design synthesis. | Generative AI |
+**Technical Domains**  
+Embedded Systems, Internet of Things (IoT), Edge Computing, Computer Vision, Deep Learning
 
 ---
 
-## 📄 Research Contributions
+## Selected Projects
 
-- 📝 Co-author of a **Springer conference paper** (Computer Vision / Agriculture)  
-- ✍️ Contributing to an upcoming **journal publication**  
-- 🔍 Assisted faculty with literature review, dataset preparation & drafting research material  
+### AutoCrash SOS – IoT-Based Autonomous Crash Alert System
 
----
+An IoT-based accident detection and emergency alert system developed using ESP32, SIM800L, and Neo-6M GPS. The system incorporates an airbag-inspired circuit-break mechanism for collision detection and emergency alert activation, with GPS-based emergency notifications and a companion Android application.
 
-## 🛠️ Tech Stack
-
-**Languages**  
-`Python` `Embedded C` 
-
-**Frameworks & Tools**  
-`PyTorch` `TensorFlow` `OpenCV`  
-`ESP32` `Arduino IDE` `ThinkerCad` 
-`SIM800L` `GPS Module` `Sensors`   
+**Technologies:** ESP32, SIM800L, Neo-6M GPS, Embedded C, Android
 
 ---
 
-## 📫 Connect With Me
+### IoT-Enabled Energy Monitoring and Load Protection System
 
-- **LinkedIn:** https://linkedin.com/in/noorul23  
-- **Email:** (noorul.mu@gmail.com)  
-- **Location:** Chennai, India  
+An ESP32-based IoT energy monitoring and load protection system using PZEM-004T for real-time electrical parameter measurement. The system integrates Blynk IoT, SIM900A GSM communication, relay-based load control, vibration-based tamper detection, and EEPROM-based data persistence.
+
+**Technologies:** ESP32, PZEM-004T, Blynk IoT, SIM900A, EEPROM
 
 ---
 
-<p align="right">
-  <i>“Engineering with purpose — building systems that matter.”</i>
-</p>
+### Paddy Leaf Disease Classification and Severity Prediction
+
+An undergraduate final-year project focused on a hybrid deep learning pipeline using ResNet50 and Vision Transformer (ViT) for paddy leaf disease classification, together with a U-Net-based segmentation model for disease severity estimation.
+
+The work was subsequently extended toward a journal manuscript.
+
+**Technologies:** ResNet50, Vision Transformer (ViT), U-Net, Deep Learning, Computer Vision
+
+---
+
+### Network Intrusion Detection System (NIDS) — NUS Academic Internship
+
+A team-based Network Intrusion Detection System developed during an academic internship at the National University of Singapore using the CIC-IDS2017 dataset for binary and multiclass network traffic classification.
+
+My contributions included dataset review, data preprocessing, exploratory data analysis (EDA), feature analysis, and model evaluation, supporting the comparative analysis of ML/DL approaches.
+
+**Technologies:** Python, Machine Learning, Deep Learning, Network Traffic Analysis
+
+---
+
+### Women Safety Alert Device
+
+A portable emergency alert system developed using ESP32, GPS, and GSM communication modules to transmit location-based distress notifications during emergency situations.
+
+**Technologies:** ESP32, GPS, GSM, Embedded Systems
+
+---
+
+## Additional Project
+
+### Campus Network Mini Project
+
+An academic networking project involving the design and simulation of a campus network topology.
+
+---
+
+## Research
+
+### Automated Early Detection of Plant Diseases using Optimized Deep Learning Techniques (RPN-SA)
+
+**Springer Conference Paper — Accepted & Presented**
+
+Co-authored under faculty supervision, with contributions to experimentation, model evaluation, and manuscript preparation. The paper was presented at the 4th International Conference on Deep Sciences for Computing and Communications (ICONDEEPCOM 2025).
+
+The final manuscript has been submitted for publication in the Springer conference proceedings, with publication status currently pending.
+
+### Paddy Leaf Disease Detection using ResNet50 + Vision Transformer + U-Net
+
+**Journal Manuscript — In Progress**
+
+An extension of the undergraduate final-year project focusing on paddy disease classification and severity prediction. The work is currently in the manuscript drafting and preparation stage for journal submission.
+
+---
+
+## Technical Skills
+
+### Programming Languages
+C, Embedded C, Python
+
+### Embedded Systems & IoT
+ESP32, STM32, Firmware Development, Sensor Integration, PCB Designing
+
+### Hardware & Electronics
+PCB Assembly, Soldering, Circuit Testing, Hardware Validation & Troubleshooting
+
+### AI & Machine Learning
+Deep Learning, Computer Vision, ResNet50, Vision Transformer (ViT), U-Net, Data Preprocessing, Exploratory Data Analysis (EDA)
+
+### Tools & Environments
+Arduino IDE, VS Code, EasyEDA, KiCad, Git, GitHub, Google Colab, Jupyter Notebook, Anaconda
+
+### Technical Domains
+Embedded Systems, Internet of Things (IoT), Edge Computing, Computer Vision, Deep Learning
+
+---
+
+## Professional Experience
+
+**IoT & Firmware Development Intern — Enarxi Innovations Pvt. Ltd.**  
+June 2026 – Present
+
+Working across embedded product development activities including PCB assembly, soldering, sensor and communication module integration, firmware programming, hardware validation, functional testing, troubleshooting, and prototype evaluation.
+
+**Academic Intern — National University of Singapore (NUS) & Amazon Web Services (AWS)**  
+Dec 2024 – Jan 2025
+
+Completed Big Data Analytics using Deep Learning at the NUS School of Computing, covering data analytics, 
+machine learning, and deep learning; achieved an A− grade. Completed Deep Learning with Amazon SageMaker through AWS Training and Certification. Applied the concepts through a team-based Network Intrusion Detection System (NIDS) project involving data preprocessing, EDA, and ML/DL model evaluation.
+
+---
+
+## Education
+
+**B.Tech – Information Technology**  
+B.S. Abdur Rahman Crescent Institute of Science and Technology  
+2021 – 2025
+
+CGPA: 7.59 | Final Semester GPA: 10.00
+
+---
+
+## Connect
+
+**LinkedIn:** https://linkedin.com/in/noorul23  
+**Email:** noorul.mu@gmail.com  
+**Location:** Chennai, India
