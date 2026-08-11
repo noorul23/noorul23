@@ -40,11 +40,11 @@ An ESP32-based IoT energy monitoring and load protection system using PZEM-004T 
 
 ---
 
-# Paddy Leaf Disease Classification and Severity Prediction
+### Paddy Leaf Disease Classification and Severity Prediction
 
-## Version 1 — Undergraduate Final-Year Project
+#### Version 1 — Undergraduate Final-Year Project
 
-### Paddy Leaf Disease Classification Using ResNet50 and Vision Transformer (ViT)
+#### Paddy Leaf Disease Classification Using ResNet50 and Vision Transformer (ViT)
 
 The completed undergraduate project developed a hybrid **ResNet50 + Vision Transformer (ViT)** model for classifying paddy leaf diseases from images. The project includes dataset preprocessing, augmentation, feature extraction, model training, evaluation, and classification of multiple paddy leaf disease categories.
 
@@ -52,9 +52,9 @@ This version represents the **final-year undergraduate project** and is availabl
 
 ---
 
-## Version 2 — Journal Research Extension
+#### Version 2 — Journal Research Extension
 
-### Enhanced Paddy Leaf Disease Classification and Severity Prediction Using ResNet50, CBAM, ViT and U-Net
+#### Enhanced Paddy Leaf Disease Classification and Severity Prediction Using ResNet50, CBAM, ViT and U-Net
 
 The project was subsequently extended into a journal research work by introducing an enhanced deep learning pipeline combining **ResNet50, CBAM, Vision Transformer (ViT), and U-Net**, with **Grad-CAM-based visual interpretation** for disease classification and severity analysis.
 
