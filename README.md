@@ -135,9 +135,9 @@ Embedded Systems, Internet of Things (IoT), Edge Computing, Computer Vision, Dee
 ## Professional Experience
 
 **IoT & Firmware Development Intern — Enarxi Innovations Pvt. Ltd.**  
-June 2026 – Present
+June 2026 – Nov 2026
 
-Working across embedded product development activities including PCB assembly, soldering, sensor and communication module integration, firmware programming, hardware validation, functional testing, troubleshooting, and prototype evaluation.
+Worked across embedded product development activities including PCB assembly, soldering, sensor and communication module integration, firmware programming, hardware validation, functional testing, troubleshooting, and prototype evaluation.
 
 **Academic Intern — National University of Singapore (NUS) & Amazon Web Services (AWS)**  
 Dec 2024 – Jan 2025
